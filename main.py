@@ -11,6 +11,7 @@ from pathlib import Path
 # Revised to read like the actual late-for-work text: a plain
 # "Running late:" opener, then alarm, keys and patience deserting
 # in escalating order, with the last one landing the joke.
+# Kept under 160 characters so it fits as a single excuse line.
 LINE = (
     "Running late: my alarm quit without notice, my keys eloped with "
     "yesterday's jeans, and my patience is still in bed pretending "
